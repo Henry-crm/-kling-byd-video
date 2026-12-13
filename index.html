@@ -59,13 +59,14 @@
 <script>
   const submitBtn = document.getElementById('submitBtn');
   const resultBox = document.getElementById('resultBox');
+  const envId = "这里后面填你的云开发环境ID";
 
   submitBtn.onclick = async () => {
     submitBtn.disabled = true;
     resultBox.innerText = "正在提交任务，请等待...";
     const prompt = `抖音短视频，比亚迪${carModel.value}，门店实景${scene.value}，店内主播出镜，${anchorStyle.value}，画面清晰，抖音短视频构图，字幕适配，汽车营销短视频，画面流畅，无水印，${extraPrompt.value}`;
     try {
-      const res = await fetch('/api/generate', {
+      const res = await fetch(`https://${envId}.tcloudbaseapp.com/generate`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ prompt, duration: Number(duration.value) })
