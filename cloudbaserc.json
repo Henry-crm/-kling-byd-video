@@ -1,0 +1,14 @@
+{
+  "envId": "后面替换成你的环境ID",
+  "functionRoot": "cloudfunctions",
+  "functions": [
+    {
+      "name": "generate",
+      "timeout": 10,
+      "envVariables": {
+        "KLING_API_KEY": "",
+        "KLING_BASE_URL": "https://api-beijing.klingai.com"
+      }
+    }
+  ]
+}
