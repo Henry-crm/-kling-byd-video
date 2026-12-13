@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "node-fetch": "^2.6.7",
+    "wx-server-sdk": "~2.6.3"
+  }
+}
